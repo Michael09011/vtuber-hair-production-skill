@@ -1,0 +1,194 @@
+{
+  "guides": [
+    {
+      "name": "SyntheticPrimary",
+      "layer": "primary",
+      "up": [
+        0,
+        0,
+        1
+      ],
+      "steps_per_segment": [
+        18,
+        24
+      ],
+      "profile_sections": 12,
+      "knots": [
+        {
+          "co": [
+            0,
+            0,
+            0
+          ],
+          "handle_left": [
+            -0.03,
+            -0.01,
+            -0.02
+          ],
+          "handle_right": [
+            0.03,
+            0.01,
+            0.02
+          ],
+          "half_width": 0.005,
+          "half_thickness": 0.002,
+          "twist_deg": -15
+        },
+        {
+          "co": [
+            0.08,
+            0.03,
+            0.06
+          ],
+          "handle_left": [
+            0.06,
+            0.02,
+            0.04
+          ],
+          "handle_right": [
+            0.1,
+            0.04,
+            0.08
+          ],
+          "half_width": 0.011,
+          "half_thickness": 0.004,
+          "twist_deg": 32
+        },
+        {
+          "co": [
+            0.15,
+            0.08,
+            0.12
+          ],
+          "handle_left": [
+            0.12,
+            0.06,
+            0.1
+          ],
+          "handle_right": [
+            0.18,
+            0.1,
+            0.14
+          ],
+          "half_width": 0.0008,
+          "half_thickness": 0.0006,
+          "twist_deg": 75
+        }
+      ]
+    },
+    {
+      "name": "SyntheticSecondary",
+      "layer": "secondary",
+      "up": [
+        0,
+        1,
+        0
+      ],
+      "steps_per_segment": 20,
+      "profile_sections": 10,
+      "section_exponent": 1.4,
+      "knots": [
+        {
+          "co": [
+            -0.03,
+            0.04,
+            0.0
+          ],
+          "handle_left": [
+            -0.05,
+            0.03,
+            -0.01
+          ],
+          "handle_right": [
+            -0.01,
+            0.05,
+            0.01
+          ],
+          "half_width": 0.003,
+          "half_thickness": 0.0015,
+          "twist_deg": 10
+        },
+        {
+          "co": [
+            0.04,
+            0.13,
+            0.04
+          ],
+          "handle_left": [
+            0.02,
+            0.1,
+            0.015
+          ],
+          "handle_right": [
+            0.06,
+            0.16,
+            0.065
+          ],
+          "half_width": 0.0007,
+          "half_thickness": 0.0004,
+          "twist_deg": -45
+        }
+      ],
+      "normal_profile": {
+        "positive_scale": 1.0,
+        "negative_scale": 0.58,
+        "positive_exponent": 1.2,
+        "positive_lateral_bias": 0.12
+      }
+    },
+    {
+      "name": "SyntheticTertiary",
+      "layer": "tertiary",
+      "up": [
+        0,
+        0,
+        1
+      ],
+      "steps_per_segment": 24,
+      "profile_sections": 8,
+      "profile_interp": "linear",
+      "knots": [
+        {
+          "co": [
+            -0.07,
+            -0.03,
+            0
+          ],
+          "handle_left": [
+            -0.07,
+            -0.03,
+            -0.03
+          ],
+          "handle_right": [
+            -0.07,
+            -0.03,
+            0.03
+          ],
+          "half_width": 0.0018,
+          "half_thickness": 0.0009,
+          "twist_deg": 0
+        },
+        {
+          "co": [
+            -0.09,
+            -0.04,
+            0.12
+          ],
+          "handle_left": [
+            -0.11,
+            -0.05,
+            0.1
+          ],
+          "handle_right": [
+            -0.07,
+            -0.03,
+            0.14
+          ],
+          "half_width": 0.0003,
+          "half_thickness": 0.0002,
+          "twist_deg": 130
+        }
+      ]
+    }
+  ]
+}
